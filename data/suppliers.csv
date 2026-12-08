@@ -1,0 +1,4 @@
+Supplier,Cost,Quality,Delivery_Days,Risk,Low_Demand,Medium_Demand,High_Demand
+Supplier A,250,7,5,4,40000,70000,90000
+Supplier B,300,9,4,2,35000,65000,110000
+Supplier C,220,6,7,6,20000,75000,120000
