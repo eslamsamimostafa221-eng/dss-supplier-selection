@@ -1,5 +1,4 @@
 # Hospital Location Selection DSS
-
 Decision Support System that helps a medical group choose the best location for a new hospital in Cairo.
 
 ## Business Problem
