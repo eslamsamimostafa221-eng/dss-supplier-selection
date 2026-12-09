@@ -1,0 +1,4 @@
+Option,Cost,Prob_High,Prob_Low,Result_High,Result_Low
+Nasr City,120,0.7,0.3,250,100
+Tagamoa,90,0.6,0.4,200,90
+October,70,0.5,0.5,160,80
