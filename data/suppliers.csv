@@ -1,0 +1,4 @@
+Supplier,Cost,Quality,Delivery_Days,Risk,Low_Demand,Medium_Demand,High_Demand
+Nasr City,120,5,3,1,100,175,250
+Tagamoa,90,3,5,3,90,145,200
+October,70,2,9,5,80,120,160
